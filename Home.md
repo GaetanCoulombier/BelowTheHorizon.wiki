@@ -7,3 +7,8 @@
 - Config files : https://www.youtube.com/watch?v=tfqJjDw0o7Y
 - GUI style : https://www.youtube.com/watch?v=7RXm0-TSJMw
 - Climbing system : https://www.youtube.com/@Brokencircuitboard and https://www.youtube.com/watch?v=RvzjsItRrJM
+
+
+
+# Ideas
+- Each craft need a certain amont of somme ressource (Example : IronBar = 1 coal + 1 iron) similar to the system of subnautica
