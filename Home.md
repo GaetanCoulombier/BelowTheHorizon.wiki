@@ -11,4 +11,7 @@
 
 
 # Ideas
-- Each craft need a certain amont of somme ressource (Example : IronBar = 1 coal + 1 iron) similar to the system of subnautica
+- There is two types of crafts :
+ - Each craft need a certain amont of somme ressource (Example : IronBar = 1 coal + 1 iron) similar to the system of subnautica
+ - The first is basic craft that you can make in your inventory
+ - The second is all the extraterestrial crafts that you Can only make with special 
