@@ -11,6 +11,7 @@
   - https://www.youtube.com/watch?v=RvzjsItRrJM
   - https://youtu.be/hRD1EstmSPs?si=MorFIkCu2sZf-ene
   - https://youtu.be/wRLmRedssvs?si=xTPEbfxP6CGybmmS
+  - https://youtu.be/d_o5aCzxpuA?si=BaH1YNljD9LU-_Zh
 - Inverse kinematic : https://youtu.be/8a7_2remjIg?si=0gXRJoXFzfLGmoO2
 
 # Ideas
