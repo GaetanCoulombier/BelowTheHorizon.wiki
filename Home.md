@@ -6,7 +6,10 @@
 - Héritage and composition : https://youtu.be/74y6zWZfQKk?si=pIh3_AS-soERYqT7
 - Config files : https://www.youtube.com/watch?v=tfqJjDw0o7Y
 - GUI style : https://www.youtube.com/watch?v=7RXm0-TSJMw
-- Climbing system : https://www.youtube.com/@Brokencircuitboard and https://www.youtube.com/watch?v=RvzjsItRrJM
+- Climbing system : 
+  - https://www.youtube.com/@Brokencircuitboard
+  - https://www.youtube.com/watch?v=RvzjsItRrJM
+  - https://youtu.be/hRD1EstmSPs?si=MorFIkCu2sZf-ene
 
 
 
