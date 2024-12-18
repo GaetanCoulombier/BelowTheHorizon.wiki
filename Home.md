@@ -10,6 +10,7 @@
   - https://www.youtube.com/@Brokencircuitboard
   - https://www.youtube.com/watch?v=RvzjsItRrJM
   - https://youtu.be/hRD1EstmSPs?si=MorFIkCu2sZf-ene
+  - https://youtu.be/wRLmRedssvs?si=xTPEbfxP6CGybmmS
 
 
 
