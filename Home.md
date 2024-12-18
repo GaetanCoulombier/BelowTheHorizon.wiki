@@ -13,7 +13,8 @@
   - https://youtu.be/wRLmRedssvs?si=xTPEbfxP6CGybmmS
   - https://youtu.be/d_o5aCzxpuA?si=BaH1YNljD9LU-_Zh
 - Inverse kinematic : https://youtu.be/8a7_2remjIg?si=0gXRJoXFzfLGmoO2
-
+- Resource creation in godot : https://www.youtube.com/watch?v=yUmY3Gi3z5U
+- PLayer movements : https://www.youtube.com/watch?v=C-1AerTEjFU
 # Ideas
 - There is two types of crafts :
   - Each craft need a certain amont of somme ressource (Example : IronBar = 1 coal + 1 iron) similar to the system of subnautica
