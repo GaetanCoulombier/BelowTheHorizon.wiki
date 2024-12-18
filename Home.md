@@ -19,3 +19,4 @@
   - The second is all the extraterestrial crafts that you can only make with a special tool (a work station) but you can use it only a certain amont of time before it breaks, it can not be taken in the inventory (it's a station). This one can produce a lot more things but you need more resources to make them. All crafts that you can already make in your inventory take less resources
 - Make and enum for player or entity state
 -  At first i wanted to do an Uncharted climbing style but since it is really difficult i am going for a Zelda breath of the wild style insted
+- Add a SpringArm3D to move thé camera closer if there is a wall
