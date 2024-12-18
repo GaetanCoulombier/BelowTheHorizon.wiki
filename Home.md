@@ -12,7 +12,7 @@
   - https://youtu.be/hRD1EstmSPs?si=MorFIkCu2sZf-ene
   - https://youtu.be/wRLmRedssvs?si=xTPEbfxP6CGybmmS
 
-
+# At first i wanted to do an Uncharted climbing style but since it is really difficult i am going for a Zelda breath of the wild style insted
 
 # Ideas
 - There is two types of crafts :
