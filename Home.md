@@ -19,6 +19,7 @@
   - Architechture of the player : https://www.youtube.com/watch?v=C-1AerTEjFU
   - Movement basis : https://www.youtube.com/watch?v=JlgZtOFMdfc
   - Import fbx files : https://www.youtube.com/watch?v=xFsEL5oAATc
+  - IK interpolation (to make the feet not going through other mesh) : https://www.youtube.com/watch?v=8a7_2remjIg
 
 # Animations
 Tool : Mixamo & Cascader or Blender
