@@ -17,6 +17,10 @@
 - PLayer movements : 
   - Architechture of the player : https://www.youtube.com/watch?v=C-1AerTEjFU
   - Movement basis : https://www.youtube.com/watch?v=JlgZtOFMdfc
+
+# Animations
+Tool : Mixamo & Cascader
+
 # Ideas
 - There is two types of crafts :
   - Each craft need a certain amont of somme ressource (Example : IronBar = 1 coal + 1 iron) similar to the system of subnautica
