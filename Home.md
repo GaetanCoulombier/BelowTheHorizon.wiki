@@ -14,9 +14,11 @@
   - https://youtu.be/d_o5aCzxpuA?si=BaH1YNljD9LU-_Zh
 - Inverse kinematic : https://youtu.be/8a7_2remjIg?si=0gXRJoXFzfLGmoO2
 - Resource creation in godot : https://www.youtube.com/watch?v=yUmY3Gi3z5U
+- Modify an imported scene : https://www.youtube.com/watch?v=h27a7rsI--k
 - PLayer movements : 
   - Architechture of the player : https://www.youtube.com/watch?v=C-1AerTEjFU
   - Movement basis : https://www.youtube.com/watch?v=JlgZtOFMdfc
+  - Import fbx files : https://www.youtube.com/watch?v=xFsEL5oAATc
 
 # Animations
 Tool : Mixamo & Cascader
