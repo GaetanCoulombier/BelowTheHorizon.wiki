@@ -21,7 +21,7 @@
   - Import fbx files : https://www.youtube.com/watch?v=xFsEL5oAATc
 
 # Animations
-Tool : Mixamo & Cascader
+Tool : Mixamo & Cascader or Blender
 
 # Ideas
 - There is two types of crafts :
