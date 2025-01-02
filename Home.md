@@ -7,6 +7,8 @@
 - Config files : https://www.youtube.com/watch?v=tfqJjDw0o7Y
 - GUI style : https://www.youtube.com/watch?v=7RXm0-TSJMw
 - Climbing system : 
+  - **First person** : https://www.youtube.com/watch?v=pipfXE-0DHI
+  - **Inspiration** : https://noelaqueche.github.io/apitf.html
   - https://www.youtube.com/@Brokencircuitboard
   - https://www.youtube.com/watch?v=RvzjsItRrJM
   - https://youtu.be/hRD1EstmSPs?si=MorFIkCu2sZf-ene
