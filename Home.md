@@ -22,6 +22,7 @@
   - Movement basis : https://www.youtube.com/watch?v=JlgZtOFMdfc
   - Import fbx files : https://www.youtube.com/watch?v=xFsEL5oAATc
   - IK interpolation (to make the feet not going through other mesh) : https://www.youtube.com/watch?v=8a7_2remjIg
+- Add tooltips in the menus
 
 # Animations
 Tool : Mixamo & Cascader or Blender
