@@ -24,6 +24,9 @@
   - IK interpolation (to make the feet not going through other mesh) : https://www.youtube.com/watch?v=8a7_2remjIg
 - Add tooltips in the menus
 
+# Style of the 3D models
+- https://youtu.be/s8N00rjil_4?si=Qz6-bAp-McWI6Wwi
+
 # Animations
 Tool : Mixamo & Cascader or Blender
 
